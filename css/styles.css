@@ -424,6 +424,7 @@ rider-keypad { display: block; margin: 12px 0; }
   flex-direction: column;
   flex: 0 0 100px;
   gap: 12px;
+  padding-bottom: 10px;
 }
 
 .last-action {

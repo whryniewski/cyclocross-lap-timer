@@ -93,7 +93,6 @@
 
 
           <div class="riders-panel">
-            <custom-entry on-submit="$ctrl.recordPass(number)"></custom-entry>
             <rider-grid riders="$ctrl.raceSort ? $ctrl.race.order : $ctrl.race.startList" pass-counts="$ctrl.race.passCounts"
                         on-select="$ctrl.recordPass(number)"></rider-grid>
           </div>
