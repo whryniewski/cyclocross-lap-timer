@@ -3,11 +3,12 @@
 
   /** The screen used while racing: rider buttons, on-screen keypad, undo and finish. */
   class RaceScreenController {
-    constructor($location, RaceService, Race, ROUTES) {
+    constructor($location, RaceService, VibrateService, Race, ROUTES) {
       this.$location = $location;
       this.raceService = RaceService;
       this.LastAction = Race.LastAction;
       this.routes = ROUTES;
+      this.vibrateService = VibrateService;
     }
 
     $onInit() {
@@ -27,6 +28,7 @@
     }
 
     recordPass(number) {
+      this.vibrateService.vibrate(50);
       this.raceService.recordPass(number);
     }
 
@@ -48,7 +50,7 @@
     }
   }
 
-  RaceScreenController.$inject = ['$location', 'RaceService', 'Race', 'ROUTES'];
+  RaceScreenController.$inject = ['$location', 'RaceService', 'VibrateService', 'Race', 'ROUTES'];
 
   angular.module('cyclocross.races').component('raceScreen', {
     controller: RaceScreenController,
