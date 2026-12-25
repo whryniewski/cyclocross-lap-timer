@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" ng-app="cyclocross" ng-strict-di>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Cyclocross Lap Timer</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="app" ng-view></main>
+
+  <!-- Vendor libraries are bundled locally so the app works without internet. -->
+  <script src="vendor/angular.min.js"></script>
+  <script src="vendor/angular-route.min.js"></script>
+
+  <!-- Core: generic building blocks -->
+  <script src="src/core/core.module.js"></script>
+  <script src="src/core/routes.constant.js"></script>
+  <script src="src/core/clock.service.js"></script>
+  <script src="src/core/storage.service.js"></script>
+  <script src="src/core/time-formatter.service.js"></script>
+  <script src="src/core/time.filters.js"></script>
+  <script src="src/core/file-downloader.service.js"></script>
+  <script src="src/core/auto-focus.directive.js"></script>
+  <script src="src/core/confirm-dialog.component.js"></script>
+
+  <!-- Races: domain model, persistence and screens -->
+  <script src="src/races/races.module.js"></script>
+  <script src="src/races/race-limits.constant.js"></script>
+  <script src="src/races/start-list.service.js"></script>
+  <script src="src/races/race.model.js"></script>
+  <script src="src/races/race-repository.service.js"></script>
+  <script src="src/races/race-archive.service.js"></script>
+  <script src="src/races/race.service.js"></script>
+  <script src="src/races/report.service.js"></script>
+  <script src="src/races/lap-color.filter.js"></script>
+  <script src="src/races/components/race-clock.component.js"></script>
+  <script src="src/races/components/custom-entry.component.js"></script>
+  <script src="src/races/components/rider-keypad.component.js"></script>
+  <script src="src/races/components/rider-grid.component.js"></script>
+  <script src="src/races/components/race-screen.component.js"></script>
+  <script src="src/races/components/race-setup.component.js"></script>
+  <script src="src/races/components/previous-races.component.js"></script>
+  <script src="src/races/components/race-report.component.js"></script>
+
+  <!-- App shell -->
+  <script src="src/app/app.module.js"></script>
+  <script src="src/app/app.config.js"></script>
+  <script src="src/app/app.routes.js"></script>
+  <script src="src/app/start-menu.component.js"></script>
+</body>
+</html>
